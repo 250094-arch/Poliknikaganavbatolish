@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART MED | Smart Poliklinika</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#home" class="logo">✚ SMART MED</a>
+
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#services">Xizmatlar</a>
+        <a href="#doctors">Shifokorlar</a>
+        <a href="#booking">Qabulga yozilish</a>
+        <a href="#myappointments">Mening qabullarim</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">Zamonaviy tibbiyot markazi</span>
+            <h1>Sog'ligingiz — bizning <span>ustuvor vazifamiz!</span></h1>
+            <p>
+                SMART MED orqali malakali shifokorlar xizmatidan
+                foydalaning va istalgan vaqtda onlayn qabulga yoziling.
+            </p>
+            <a href="#booking" class="btn">Qabulga yozilish →</a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1000"
+                alt="Tibbiy xizmat"
+            >
+        </div>
+    </section>
+
+    <section class="section" id="services">
+        <div class="section-heading">
+            <span>Bizning imkoniyatlarimiz</span>
+            <h2>Tibbiy xizmatlar</h2>
+        </div>
+
+        <div class="cards">
+            <article class="card">
+                <div class="card-icon">🩺</div>
+                <h3>Terapiya</h3>
+                <p>Umumiy salomatlikni tekshirish va davolash.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon">❤️</div>
+                <h3>Kardiologiya</h3>
+                <p>Yurak va qon-tomir tizimini tekshirish.</p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">👶</div>
+                <h3>Pediatriya</h3>
+                <p>Bolalar salomatligini nazorat qilish.</p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🧠</div>
+                <h3>Nevrologiya</h3>
+                <p>Asab tizimi bilan bog'liq muammolarni tekshirish.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section doctors-section" id="doctors">
+        <div class="section-heading">
+            <span>Bizning mutaxassislar</span>
+            <h2>Malakali shifokorlar</h2>
+        </div>
+
+        <div class="cards" id="doctorCards">
+            <p>Shifokorlar yuklanmoqda...</p>
+        </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+        <div class="section-heading">
+            <span>Onlayn xizmat</span>
+            <h2>Qabulga yozilish</h2>
+            <p>Ma'lumotlaringizni kiriting va shifokorni tanlang.</p>
+        </div>
+
+        <form class="form" id="appointmentForm">
+            <label>Ism va familiya</label>
+            <input id="name" type="text"
+                   placeholder="Ism va familiyangiz" required>
+
+            <label>Telefon raqam</label>
+            <input id="phone" type="tel"
+                   placeholder="+998 90 123 45 67" required>
+
+            <label>Shifokor</label>
+            <select id="doctor" required>
+                <option value="">Shifokorni tanlang</option>
+            </select>
+                        <label>Qabul sanasi</label>
+            <input id="date" type="date" required>
+
+            <label>Qabul vaqti</label>
+            <select id="time" required>
+                <option value="">Vaqtni tanlang</option>
+                <option value="09:00">09:00</option>
+                <option value="10:00">10:00</option>
+                <option value="11:00">11:00</option>
+                <option value="12:00">12:00</option>
+                <option value="14:00">14:00</option>
+                <option value="15:00">15:00</option>
+            </select>
+
+            <button class="btn submit-btn" type="submit">
+                Qabulga yozilish
+            </button>
+
+            <p id="bookingMessage" class="message" aria-live="polite"></p>
+        </form>
+    </section>
+        <section class="section" id="myappointments">
+        <div class="section-heading">
+            <span>Shaxsiy ma'lumotlar</span>
+            <h2>Mening qabullarim</h2>
+        </div>
+
+        <form class="search-form" id="searchForm">
+            <input id="searchPhone" type="tel"
+                   placeholder="Telefon raqamingizni kiriting" required>
+            <button class="btn" type="submit">Qidirish</button>
+        </form>
+
+        <p id="searchMessage" class="message" aria-live="polite"></p>
+        <div id="appointmentsList" class="appointment-list"></div>
+    </section>
+</main>
+
+<footer class="footer">
+    <h2>✚ SMART MED</h2>
+    <p>Zamonaviy tibbiyot — sog'lom kelajak!</p>
+    <p>© 2026 SMART MED. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
